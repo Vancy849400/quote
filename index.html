@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote of the Day</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body
+    class="bg-gradient-to-br from-indigo-500 to-purple-600 min-h-screen flex items-center justify-center p-4"
+  >
+    <div
+      class="bg-white rounded-2xl shadow-2xl p-8 max-w-lg w-full text-center transition-all duration-300 transform hover:scale-[1.01]"
+    >
+      <h1
+        class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-indigo-100 pb-4"
+      >
+        Quote of the Day
+      </h1>
+
+      <div class="mb-6">
+        <i
+          class="fas fa-quote-left text-indigo-300 text-2xl float-left mr-2"
+        ></i>
+        <blockquote
+          id="quote"
+          class="text-xl text-gray-700 italic font-medium leading-relaxed min-h-[80px] flex items-center justify-center"
+        >
+          Loading amazing thought...
+        </blockquote>
+        <i
+          class="fas fa-quote-right text-indigo-300 text-2xl float-right ml-2"
+        ></i>
+      </div>
+
+      <div class="mb-8 flex justify-end items-center">
+        <span class="text-gray-400 mr-2">—</span>
+        <span id="author" class="text-indigo-600 font-semibold italic text-lg"
+          >Loading...</span
+        >
+      </div>
+
+      <div class="flex justify-between border-t border-gray-100 pt-6">
+        <button
+          id="tweet-btn"
+          class="flex items-center gap-2 border border-gray-300 text-gray-600 px-4 py-2 rounded-lg hover:bg-sky-50 hover:text-sky-500 hover:border-sky-300 transition-colors cursor-pointer"
+          title="Tweet this quote"
+          onclick="tweet()"
+        >
+          <i class="fab fa-twitter"></i> Tweet
+        </button>
+
+        <button
+          id="new-quote-btn"
+          class="bg-indigo-600 text-white px-6 py-2 rounded-lg hover:bg-indigo-700 active:bg-indigo-800 transition-colors shadow-md cursor-pointer"
+          onclick="getQuotes(apiUrl)"
+        >
+          New Quote
+        </button>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
